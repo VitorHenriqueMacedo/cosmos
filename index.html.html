@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cosmos Explica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Inter:wght@300;400&display=swap" rel="stylesheet" />
+    <link rel="icon" href="favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <canvas id="starfield"></canvas>
+
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">🌌 Cosmos</div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <div class="nav-links" id="navLinks">
+                <a href="estrelas/estrelas.html" class="nav-link">Estrelas</a>
+                <a href="planetas/planetas.html" class="nav-link">Planetas</a>
+                <a href="nebulosas/nebulosas.html" class="nav-link">Nebulosas</a>
+                <a href="galaxias/galaxias.html" class="nav-link">Galáxias</a>
+                <a href="buracos-negros/buracos-negros.html" class="nav-link">Buracos Negros</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <h1 class="main-title">Entendendo os Objetos Celestiais</h1>
+        <p class="main-description">
+            Objetos celestiais são entidades físicas que ocorrem naturalmente no espaço. Eles têm sido observados e estudados por séculos.
+        </p>
+
+        <section class="grid-container">
+            <article class="box fade-in">
+                <a href="estrelas/estrelas.html" class="box-link">
+                    <img src="estrelas/imagens/sol.jpg" alt="O Sol, nossa estrela mais próxima." class="box-image" />
+                    <h2 class="box-title">Estrelas</h2>
+                    <p class="box-text">O que são estrelas e como elas se formam?</p>
+                </a>
+            </article>
+
+            <article class="box fade-in">
+                <a href="planetas/planetas.html" class="box-link">
+                    <img src="planetas/imagens/jupiter.jpg" alt="Júpiter" class="box-image" />
+                    <h2 class="box-title">Planetas</h2>
+                    <p class="box-text">Quem descobriu os planetas e como eles se formam?</p>
+                </a>
+            </article>
+
+            <article class="box fade-in">
+                <a href="nebulosas/nebulosas.html" class="box-link">
+                    <img src="nebulosas/imagens/nebulosa.jpg" alt="Nebulosa" class="box-image" />
+                    <h2 class="box-title">Nebulosas</h2>
+                    <p class="box-text">O que são nebulosas e como elas são criadas?</p>
+                </a>
+            </article>
+
+            <article class="box fade-in">
+                <a href="galaxias/galaxias.html" class="box-link">
+                    <img src="galaxias/imagens/galaxia.jpg" alt="Andrômeda" class="box-image" />
+                    <h2 class="box-title">Galáxias</h2>
+                    <p class="box-text">O que são galáxias e como se formam?</p>
+                </a>
+            </article>
+
+            <article class="box fade-in">
+                <a href="buracos-negros/buracos-negros.html" class="box-link">
+                    <img src="buracos-negros/imagens/buraco-negro.jpg" alt="Buraco negro" class="box-image" />
+                    <h2 class="box-title">Buracos Negros</h2>
+                    <p class="box-text">O que são buracos negros e como foram fotografados?</p>
+                </a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Cosmos Explica. Todos os direitos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
